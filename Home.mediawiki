@@ -3,7 +3,7 @@ Welcome to the student_dxjasmine wiki!
 =My Info=
 *Name: Jiayan Wang
 *Year of study: 4th year
-*Major: Bioinformatics and computational biology speciality
+*Major: Bioinformatics and computational biology specialist
 *E-mail: dxjasmine@gmail.com 
 *Github Handle: dxjasmine
 *Link to course Repo: [https://github.com/bcb420-2020/student_dxjasmine]
@@ -14,5 +14,4 @@ Welcome to the student_dxjasmine wiki!
 [[2.Docker]]
 
 =Insights=
-
- {{CC-BY}}
+{{CC-BY}}
