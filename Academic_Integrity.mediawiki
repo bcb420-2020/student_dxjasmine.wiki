@@ -1,0 +1,27 @@
+=Objective=
+  Time estimated: 60 mins; taken 60 mins; date started: 2020-01-10; date completed: 2020-01-10
+*to fully understand the instance of plagiarism and full disclosure policy
+*to be familiar with proper citation and reference format
+
+=Procedures=
+#Read and review [http://steipe.biochemistry.utoronto.ca/abc/index.php/ABC-Plagiarism “Plagiarism and academic integrity”] unit
+#Read and review [https://governingcouncil.utoronto.ca/secretariat/policies/code-behaviour-academic-matters-july-1-2019 CODE OF BEHAVIOUR ON ACADEMIC MATTERS] from UofT website
+#Read APA citation guide
+
+=Results=
+*understood the definition of plagiarism: taking any idea or content without referencing the original source
+*understood full disclosure policy: always cite! cite more is better than less.
+*reviewed the APA citation guide and applied in this unit in the reference section
+
+=Conclusion=
+I understood science integrity and will follow the full disclosure policy.
+
+=Outlook for the next taks=
+*adding reference for other journal entries
+*to start the initial set up for docker
+*to review the material from BCH441
+
+=Note and Reference=
+# ABC-Plagiarism - “A B C.” (n.d.). Retrieved January 10, 2020, from http://steipe.biochemistry.utoronto.ca/abc/index.php/ABC-Plagiarism
+#Code of Behaviour on Academic Matters [July 1, 2019] | The Office of the Governing Council, Secretariat. (n.d.). Retrieved January 10, 2020, from https://governingcouncil.utoronto.ca/secretariat/policies/code-behaviour-academic-matters-july-1-2019
+#APA Style - Cite it Right: Academic Integrity at the Rotman School of Management. - Research guides at University of Toronto. (n.d.). Retrieved January 10, 2020, from https://guides.library.utoronto.ca/c.php?g=250462&p=1670709 
