@@ -4,7 +4,7 @@
 *to be familiar with proper citation and reference format
 
 =Procedures=
-#Read and review [http://steipe.biochemistry.utoronto.ca/abc/index.php/ABC-Plagiarism “Plagiarism and academic integrity”] unit
+#Read [https://bcb420-2020.github.io/General_course_prep/plagiarism.html Plagiarism and academic integrity] chapter
 #Read and review [https://governingcouncil.utoronto.ca/secretariat/policies/code-behaviour-academic-matters-july-1-2019 CODE OF BEHAVIOUR ON ACADEMIC MATTERS] from UofT website
 #Read APA citation guide
 
@@ -22,6 +22,6 @@ I understood science integrity and will follow the full disclosure policy.
 *to review the material from BCH441
 
 =Note and Reference=
-# ABC-Plagiarism - “A B C.” (n.d.). Retrieved January 10, 2020, from http://steipe.biochemistry.utoronto.ca/abc/index.php/ABC-Plagiarism
+# Chapter 5 Plagiarism and academic integrity | BCB420 - Computational System Biology. (2020). Retrieved January 10, 2020, from https://bcb420-2020.github.io/General_course_prep/plagiarism.html
 #Code of Behaviour on Academic Matters [July 1, 2019] | The Office of the Governing Council, Secretariat. (n.d.). Retrieved January 10, 2020, from https://governingcouncil.utoronto.ca/secretariat/policies/code-behaviour-academic-matters-july-1-2019
 #APA Style - Cite it Right: Academic Integrity at the Rotman School of Management. - Research guides at University of Toronto. (n.d.). Retrieved January 10, 2020, from https://guides.library.utoronto.ca/c.php?g=250462&p=1670709 
