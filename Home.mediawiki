@@ -9,9 +9,12 @@ Welcome to the student_dxjasmine wiki!
 *Link to course Repo: [https://github.com/bcb420-2020/student_dxjasmine]
 
 =Journal Entries=
-*[[ Template | https://github.com/bcb420-2020/student_dxjasmine/wiki/Template]]
-*[[ Plagiarism | https://github.com/bcb420-2020/student_dxjasmine/wiki/Plagiarism]] 
-*[[ Docker | https://github.com/bcb420-2020/student_dxjasmine/wiki/Docker ]]
+[[ Journal Template | https://github.com/bcb420-2020/student_dxjasmine/wiki/Template]]
+
+1.2 [[ Introduction to Docker | https://github.com/bcb420-2020/student_dxjasmine/wiki/Docker ]]
+
+1.1 [[ Academic Integrity and Plagiarism | https://github.com/bcb420-2020/student_dxjasmine/wiki/Plagiarism]] 
+
 
 =Insights=
 {{CC-BY}}
