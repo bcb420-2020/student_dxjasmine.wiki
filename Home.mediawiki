@@ -17,4 +17,7 @@ Welcome to the student_dxjasmine wiki!
 
 
 =Insights=
+
+[[ My Insights | https://github.com/bcb420-2020/student_dxjasmine/wiki/Insight]]
+
 {{CC-BY}}
