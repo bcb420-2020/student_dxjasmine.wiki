@@ -1,0 +1,18 @@
+=Journal: Initial set up=
+==Objective==
+  Time estimated: 60 mins; taken 60 mins; date started: 2020-01-10; date completed: 2020-01-10
+* to set up github repo and wiki page for BCB420
+* to set up docker on my computer
+
+==Procedures==
+#
+
+==Results==
+
+==Conclusion==
+
+==Outlook for the next taks==
+
+==Note and Reference==
+
+ 
