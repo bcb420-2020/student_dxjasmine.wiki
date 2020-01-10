@@ -5,6 +5,7 @@
 
 =Procedures=
 #Read [https://bcb420-2020.github.io/General_course_prep/plagiarism.html Plagiarism and academic integrity] chapter
+#Read [http://advice.writing.utoronto.ca/using-sources/how-not-to-plagiarize writing advice]
 #Read and review [https://governingcouncil.utoronto.ca/secretariat/policies/code-behaviour-academic-matters-july-1-2019 CODE OF BEHAVIOUR ON ACADEMIC MATTERS] from UofT website
 #Read APA citation guide
 
