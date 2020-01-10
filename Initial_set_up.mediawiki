@@ -4,9 +4,13 @@
 * to set up docker on my computer
 
 =Procedures=
-#
+# submit github username on student wiki repo-issues page
+# accept invitation email(check gmail update folder) 
+# start wiki page and add links to the [https://github.com/bcb420-2020/Student_Wiki/wiki student wiki page]
+# download and set up docker on my computer
 
 =Results=
+
 
 =Conclusion=
 
