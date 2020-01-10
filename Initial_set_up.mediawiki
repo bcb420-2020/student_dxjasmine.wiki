@@ -10,13 +10,18 @@
 # download and set up docker on my computer
 
 =Results=
-
+Docker set up
+# navigated to download page https://hub.docker.com/?overlay=onboarding for docker desktop but failed. docker desktop is only available for win 10 pro
+# searched for alternatives and I found instructions to install docker toolbox 
+# open kitematic and set up failed. uninstalled the virtual machine and re-try. failed again.
+# trouble shooting with virtual machine
 
 =Conclusion=
 
 =Outlook for the next taks=
 *get to learn more about docker 
-*get to start with assignment 1
+*continue with course material on preparation unit and R basics
+*prepare for the quiz 
 
 =Note and Reference=
 
