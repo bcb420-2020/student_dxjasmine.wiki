@@ -15,6 +15,8 @@
 =Conclusion=
 
 =Outlook for the next taks=
+*get to learn more about docker 
+*get to start with assignment 1
 
 =Note and Reference=
 
