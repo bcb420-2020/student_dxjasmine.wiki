@@ -4,19 +4,39 @@
 * to set up docker on my computer
 
 =Procedures=
+'''Github repo and wiki set up'''
 # submit github username on student wiki repo-issues page
 # accept invitation email(check gmail update folder) 
 # start wiki page and add links to the [https://github.com/bcb420-2020/Student_Wiki/wiki student wiki page]
-# download and set up docker on my computer
 
-=Results=
-Docker set up
-# navigated to download page https://hub.docker.com/?overlay=onboarding for docker desktop but failed. docker desktop is only available for win 10 pro
-# searched for alternatives and I found instructions to install docker toolbox 
-# open kitematic and set up failed. uninstalled the virtual machine and re-try. failed again.
-# trouble shooting with virtual machine
+'''Docker set up'''
+*install the latest docker on IOS 
+<source lang="R">
+$ brew cask install docker
+</source>
+
+*check version 
+<source lang="R">
+$ docker --version
+Docker version 19.03.5, build 633a0ea
+</source>
+
+*download BCB420 [https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile Docker file]
+
+*create the image of BCB420 docker file
+<source lang="R">
+cd bcb420
+touch Dockerfile
+docker build -t bcb420_image .
+</source>
+
+*Notes
+:*image: an instance of container 
+:*container: a descriptive image
 
 =Conclusion=
+Managed to set up my github repo and started my wiki page
+Learned to use docker basics and created a image of BCB docker file
 
 =Outlook for the next taks=
 *get to learn more about docker 
@@ -24,5 +44,5 @@ Docker set up
 *prepare for the quiz 
 
 =Note and Reference=
-
+A Docker Tutorial for Beginners. (n.d.). Retrieved January 10, 2020, from https://docker-curriculum.com/
  
