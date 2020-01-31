@@ -1,0 +1,19 @@
+==Objective==
+  Time estimated: 60 mins; taken 60 mins; date started: 2020-01-30; date completed: 2020-02-1
+
+==Procedures==
+
+==Results==
+*'''my dataset''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103095 GSE103095]
+*'''title''': Comparison of 7 small cell lung cancer PDX models, cultured ex vivo, for response to LSD1 inhibitor RG6016/ORY1001
+*'''brief notes'''
+:*
+
+==Conclusion==
+
+==Outlook for the next taks==
+
+==Note and Reference==
+
+ 
+ 
