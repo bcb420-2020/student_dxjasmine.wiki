@@ -18,6 +18,34 @@ file.info('GEOmetadb.sqlite')
 con <- dbConnect(SQLite(),'GEOmetadb.sqlite')
 </source>
 
+3.connect to GEO meta data database
+<source lang = r>
+
+con <- dbConnect(SQLite(),'GEOmetadb.sqlite')
+</source>
+
+4.construct sql-based query. I am looking for datasets that are:
+
+*RNASeq data
+*human
+*dataset from within 5 years
+*related to lung cancer
+*supplementary file is counts
+<source lang = r>
+
+sql <- paste("SELECT DISTINCT gse.title,gse.gse, gpl.title,",
+             " gse.submission_date,",
+             " gse.supplementary_file",
+             "FROM",
+             "  gse JOIN gse_gpl ON gse_gpl.gse=gse.gse",
+             "  JOIN gpl ON gse_gpl.gpl=gpl.gpl",
+             "WHERE",
+             "  gse.submission_date > '2015-01-01' AND",
+             "  gse.title LIKE '%lUNG CANCER%' AND", 
+             "  gpl.organism LIKE '%Homo sapiens%' AND",
+             "  gpl.title LIKE '%HiSeq%' ",
+             "  ORDER BY gse.submission_date DESC",sep=" ")
+</source>
 
 ==Results==
 :SQLite file
