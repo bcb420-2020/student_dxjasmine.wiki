@@ -10,6 +10,9 @@ Welcome to the student_dxjasmine wiki!
 
 =Journal Entries=
 [[ Journal Template | https://github.com/bcb420-2020/student_dxjasmine/wiki/Template]]
+2.2 [[GEO and GEOmetadb| https://github.com/bcb420-2020/student_dxjasmine/wiki/Geo_and_GEOmetadb ]]
+
+2.1 [[Gene expression analysis| https://github.com/bcb420-2020/student_dxjasmine/wiki/Gene_expression_analysis ]]
 
 1.3 [[Recap - R basics | https://github.com/bcb420-2020/student_dxjasmine/wiki/Recap_R_basics ]]
 
