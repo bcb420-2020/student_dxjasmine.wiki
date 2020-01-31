@@ -1,4 +1,3 @@
-=Journal:title=
 ==Objective==
   Time estimated: 60 mins; taken 60 mins; date started: 2020-01-30; date completed: 2020-01-31
 
@@ -45,6 +44,13 @@ sql <- paste("SELECT DISTINCT gse.title,gse.gse, gpl.title,",
              "  gpl.organism LIKE '%Homo sapiens%' AND",
              "  gpl.title LIKE '%HiSeq%' ",
              "  ORDER BY gse.submission_date DESC",sep=" ")
+</source>
+5.run query and ensure the samples contains counts data
+<source lang = r>
+
+rs <- dbGetQuery(con,sql)
+counts_files <- rs$supplementary_file[grep(rs$supplementary_file,
+                                           pattern = "count",ignore.case = TRUE)]
 </source>
 
 ==Results==
