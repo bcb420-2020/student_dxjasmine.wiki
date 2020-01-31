@@ -1,0 +1,34 @@
+=Journal:title=
+==Objective==
+  Time estimated: 60 mins; taken 60 mins; date started: 2020-01-30; date completed: 2020-01-31
+
+==Procedures==
+1. install package 
+<source lang = r>
+if (!requireNamespace("BiocManager", quietly = TRUE))
+  install.packages("BiocManager")
+if (!requireNamespace("GEOmetadb", quietly = TRUE))
+  BiocManager::install("GEOmetadb")
+library(GEOmetadb)
+</source>
+
+2. get the most updated meta data: SQLite file
+<source lang = r>
+file.info('GEOmetadb.sqlite')
+con <- dbConnect(SQLite(),'GEOmetadb.sqlite')
+</source>
+
+
+==Results==
+:SQLite file
+ It is the SQL database that sore the meta data associated with all GEO DATASET INCLUDING GSM,GPL,GSE,GDS
+ Once downloaded, it enable sql queries among the database.  
+ ref:https://bioconductor.org/packages/devel/bioc/vignettes/GEOmetadb/inst/doc/GEOmetadb.html
+==Conclusion==
+
+==Outlook for the next taks==
+
+==Note and Reference==
+
+ 
+ 
