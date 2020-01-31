@@ -4,6 +4,14 @@
 ==Procedures==
 
 ==Results==
+*feedback on first attempt
+
+[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113711 GSE113711 ]
+
+CAGE profiling after treatment with JQ1 BET inhibitor in lung cancer cell line 
+
+Looks OK, since they were able to do differential expression with it and edgeR lists CAGE-seq as a [https://bioconductor.org/packages/release/bioc/html/edgeR.html use case]. Good to go
+
 *'''my dataset''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103095 GSE103095]
 *'''title''': Comparison of 7 small cell lung cancer PDX models, cultured ex vivo, for response to LSD1 inhibitor RG6016/ORY1001
 *'''brief notes'''
