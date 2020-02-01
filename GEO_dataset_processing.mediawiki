@@ -12,10 +12,15 @@ CAGE profiling after treatment with JQ1 BET inhibitor in lung cancer cell line
 
 Looks OK, since they were able to do differential expression with it and edgeR lists CAGE-seq as a [https://bioconductor.org/packages/release/bioc/html/edgeR.html use case]. Good to go
 
-*'''my dataset''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103095 GSE103095]
-*'''title''': Comparison of 7 small cell lung cancer PDX models, cultured ex vivo, for response to LSD1 inhibitor RG6016/ORY1001
+*'''my dataset''': [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113493 GSE113493]
+*'''title''': Global transcriptional profiling changes upon knockdown of G9a in human non-small cell lung cancer cells
 *'''brief notes'''
-:*
+:* what is G9a: 
+::* a histone methyltransferase responsible for lysine 9 (Lys 9) of histone H3 (H3K9)
+::* potential therapeutic target for non-small cell lung cancer (NSCLC)
+:*experiment purpose,method and conclusion
+
+
 
 ==Conclusion==
 
