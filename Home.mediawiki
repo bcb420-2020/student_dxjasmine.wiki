@@ -11,6 +11,9 @@ Welcome to the student_dxjasmine wiki!
 =Journal Entries=
 [[ Journal Template | https://github.com/bcb420-2020/student_dxjasmine/wiki/Template]]
 
+2.5 [[G Profiler| https://github.com/bcb420-2020/student_dxjasmine/wiki/G_Profiler ]]
+
+
 2.4 [[Gene annotation dataset| https://github.com/bcb420-2020/student_dxjasmine/wiki/Gene_annotation_dataset ]]
 
 2.3 [[GEO dataset processing| https://github.com/bcb420-2020/student_dxjasmine/wiki/GEO_dataset_processing ]]
