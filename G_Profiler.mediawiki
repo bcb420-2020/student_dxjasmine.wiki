@@ -1,29 +1,47 @@
 =Journal:title=
 ==Objective==
   Time estimated: 60 mins; taken 60 mins; date started: 2020-02-24; date completed: 2020-01-24
-
+To work through [https://github.com/bcb420-2020/Student_Wiki/wiki#homework-assignment---due-february-25-2020 G profiler homework] on gene enrichment analysis using the G Profiler program.
 ==Procedures==
+# Go to [https://biit.cs.ut.ee/gprofiler/gost g:Profiler] 
+# Use the [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt list of genes] as query input
+# choose '''Benjamini hochberg FDR''' from "significance threshold" tab 
+# choose '''Reactome''', '''GO biological process''', and '''Wiki pathways''' in data source tab
+# leave the rest as default and run query 
+
+
 Note:
 - filter the term size: 2-250. large term size could produce the noise. 
 ==Results==
 1.What is the top term returned in each data source?
- The top term is immune response(GO:00069554) with p value:265×10&sup2;-145
+  GO biological process: immune response(GO:00069554) 
+  Reactome: Immune System (REAC:R-HSA-1682563)
+  Wiki pathways: Allograft Rejection
 2.How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+  Immune response: 2286 genes 
+  Immune System: 2146 genes
+  Allograft Rejection: 88 genes
 
 3.How many genes from our query are found in the above genesets?
-
+  Immune response: 285 genes 
+  Immune System: 221 genes
+  Allograft Rejection: 35 genes
 4.Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
-
+  yes, the change in term size reduce the number of result.
+  GO biological process: Response to interferon-gamma
+  Reactome: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell
+  Wiki pathways: Allograft Rejection
+  Result for wiki pathway stays the same
+  
 5.Which of the 4 ovarian cancer expression subtypes do you think this list represents?
-immunoreactive
+  immunoreactive since all terms at the top are related to immune.
 
 6.Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
+  No, TFEC is not found in the limited detailed result (term size 5-200). It is associated within 2-1000 term size. 
+  
+  
 
 
-
-==Conclusion==
-
-==Outlook for the next taks==
 
 ==Note and Reference==
 
