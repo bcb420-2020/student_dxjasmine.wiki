@@ -11,6 +11,8 @@ Welcome to the student_dxjasmine wiki!
 =Journal Entries=
 [[ Journal Template | https://github.com/bcb420-2020/student_dxjasmine/wiki/Template]]
 
+10 [[GSEA Analysis | https://github.com/bcb420-2020/student_dxjasmine/wiki/GSEA_Analysis ]]
+
 9 [[Differential Gene expression| https://github.com/bcb420-2020/student_dxjasmine/wiki/Differential_Gene_expression ]]
 
 
