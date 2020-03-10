@@ -1,4 +1,6 @@
 # Objective
+  Time estimated: 60 mins; taken 60 mins; date started: 2020-03-10; date completed: 2020-03-10
+
 # Procedure
 1. Go to [GSEA Homework](https://github.com/bcb420-2020/Student_Wiki/wiki#homework-assignment---due-march-102020)
 2. [Lecture 7](https://risserlin.github.io/BCB420-lectures-public/lecture7_review_intro_to_GSEA.html) review and literature review
@@ -12,7 +14,10 @@
 6. go to RunGESAPrerank，select mesenchymal vs immuno rank file as ranked file and Human_GOBP_AllPathways dataset as my gene sets; select no collapse; set max siz = 250; set min = 15. leave the rest as default
 7. result file is in out folder -- "index.html"
 
-# Result
+# Results and Interpretation 
+1. Explain the reasons for using each of the above parameters
+   
+2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?
 
 
 # Reference
