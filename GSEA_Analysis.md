@@ -25,6 +25,15 @@
    * collapse: no collapse as no need for collapsing 
    * limit: set max to 200 in order to exclude extremely large datasets in some pathways
 2. What is the top gene set returned for the Mesenchymal subtype? What is the top gene set returned for the Immunoreactive subtype?
+   * Top gene set for Mesenchymal subtype : 
+      * HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+      * Enrichment Score (ES)= 0.86477077
+      * Normalized Enrichment Score (NES) = 2.6065168
+
+   * Top gene set for Immunoreactive subtype: 
+      * HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
+      * Enrichment Score (ES)= -0.8591
+      * Normalized Enrichment Score (NES) = -3.0393002
 
 
 # Reference
