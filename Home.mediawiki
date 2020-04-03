@@ -11,6 +11,8 @@ Welcome to the student_dxjasmine wiki!
 =Journal Entries=
 [[ Journal Template | https://github.com/bcb420-2020/student_dxjasmine/wiki/Template]]
 
+12 [[assignment 3| https://github.com/bcb420-2020/student_dxjasmine/wiki/assignment_3 ]]
+
 11 [[Post Analysis | https://github.com/bcb420-2020/student_dxjasmine/wiki/Post_Analysis ]]
 
 10 [[GSEA Analysis | https://github.com/bcb420-2020/student_dxjasmine/wiki/GSEA_Analysis ]]
